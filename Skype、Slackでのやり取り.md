@@ -8,3 +8,8 @@
  [SourceTreeでdevelopブランチを作って作業する方法]:https://www.lisz-works.com/entry/sourcetree-develop-brunch
 
 * release ブランチは今回の試作では作らない予定
+
+### 2019/10/24 
+* 画面イメージのIssueに画像を添付したら、そのIssueにコメントで指摘とかできる
+  * 参考リンク：[Issue およびプルリクエストのファイル添付](https://help.github.com/ja/github/managing-your-work-on-github/file-attachments-on-issues-and-pull-requests)
+* Issueに画像あげる際は、画像の位置情報とか削除してからアップロードしたほうがいいかも
