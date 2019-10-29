@@ -9,6 +9,11 @@
 
 * release ブランチは今回の試作では作らない予定
 
+### 2019/10/18 
+* wikiに困ったことのトピックを作成
+   * 次世代に展開していく場合にそれを振り返ってより良くしていくため
+   * 試作開発を進めていく上で、困ったことと、それをどう解決したのかってところを何か残していく。
+
 ### 2019/10/24 
 * 画面イメージのIssueに画像を添付したら、そのIssueにコメントで指摘とかできる
   * 参考リンク：[Issue およびプルリクエストのファイル添付](https://help.github.com/ja/github/managing-your-work-on-github/file-attachments-on-issues-and-pull-requests)
