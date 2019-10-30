@@ -18,3 +18,13 @@
 * 画面イメージのIssueに画像を添付したら、そのIssueにコメントで指摘とかできる
   * 参考リンク：[Issue およびプルリクエストのファイル添付](https://help.github.com/ja/github/managing-your-work-on-github/file-attachments-on-issues-and-pull-requests)
 * Issueに画像あげる際は、画像の位置情報とか削除してからアップロードしたほうがいいかも
+
+### 2019/10/30
+* プルリクは1タスクの最後に行う
+* 作業順はProjectsの開発管理上で見たときの上から順で行う。Projectsの開発管理上でのIssueの順番は、ReadMeの開発の流れに書いてる順番にしている。
+* Issueの番号は、単純に作成時に連番で振られるから、作業の順番とは別となっている。
+* プルリク時のルール
+  * プルリクするときのプルリクのコメント欄は、関連するIssueとしてIssue番号を"#"付きで記載する。
+  * ReviewersとAssigneesに中田、Projectsに開発管理の未着手を入力する。
+* feature/createScreensListは一旦Closeする。タスクで画面一覧を作成後に再度新規プルリクする。
+* Issue作るときはLabelを選択する。Issueが増えてくるとProjectsが見づらくなるため。
