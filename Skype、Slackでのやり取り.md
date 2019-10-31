@@ -28,3 +28,7 @@
   * ReviewersとAssigneesに中田、Projectsに開発管理の未着手を入力する。
 * feature/createScreensListは一旦Closeする。タスクで画面一覧を作成後に再度新規プルリクする。
 * Issue作るときはLabelを選択する。Issueが増えてくるとProjectsが見づらくなるため。
+
+### 2019/10/31
+* [https://qiita.com/akiko-pusu/items/77ff9e642a9b24cdab85 ](https://qiita.com/akiko-pusu/items/77ff9e642a9b24cdab85 )
+* [https://qiita.com/NagaokaKenichi/items/28a067042cdb71d92fe1 ](https://qiita.com/NagaokaKenichi/items/28a067042cdb71d92fe1 )
