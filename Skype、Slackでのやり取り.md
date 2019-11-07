@@ -32,3 +32,9 @@
 ### 2019/10/31
 * [https://qiita.com/akiko-pusu/items/77ff9e642a9b24cdab85 ](https://qiita.com/akiko-pusu/items/77ff9e642a9b24cdab85 )
 * [https://qiita.com/NagaokaKenichi/items/28a067042cdb71d92fe1 ](https://qiita.com/NagaokaKenichi/items/28a067042cdb71d92fe1 )
+
+### 2019/11/07
+* ProjectsのタスクのIssue、着手したら着手中に移動する。
+* 更新が完了したら、Issueの中に「完了しました」とコメントする。
+* レビューして指摘がなければIssueクローズする。
+* 完了報告は不要。
