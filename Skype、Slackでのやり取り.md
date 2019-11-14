@@ -60,7 +60,7 @@ wikiの指摘
 →追加する。(柏木)
 
 ### 2019/11/14
-* Actionsのメニューが追加された
+* GitHubにActionsのメニューが追加された
   * 以下がリンク↓
   * [https://codezine.jp/article/detail/11450](https://codezine.jp/article/detail/11450)
   * [https://help.github.com/ja/actions/automating-your-workflow-with-github-actions/about-github-actions](https://help.github.com/ja/actions/automating-your-workflow-with-github-actions/about-github-actions)
