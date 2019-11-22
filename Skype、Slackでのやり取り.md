@@ -64,3 +64,8 @@ wikiの指摘
   * 以下がリンク↓
   * [https://codezine.jp/article/detail/11450](https://codezine.jp/article/detail/11450)
   * [https://help.github.com/ja/actions/automating-your-workflow-with-github-actions/about-github-actions](https://help.github.com/ja/actions/automating-your-workflow-with-github-actions/about-github-actions)
+
+### 2019/11/22  
+* Issue #4以降は各自で追加
+* ReadMeの開発の流れをベースに各Issueの中に、必要な詳細タスクをチェックボックス付きで追加する。
+* 大まかなスケジュールを決めておくとベスト。Issueの説明の中にメモしておく程度でいい。
