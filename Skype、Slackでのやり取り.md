@@ -77,6 +77,6 @@ wikiの指摘
 
 ### 2019/12/04(関連Issue#1)  
 * プルリクについて、修正したコメントごとに修正した旨を、修正不要のものはその理由を、各コメントにリプライでコメントする。  
-* コメントをレビュアが確認してOKの場合はResolve押す。
+* コメントをレビュアが確認してOKの場合はResolve押される。
 * 全部のコメントが解決したらクローズされる。  
 * [Resolve conversation?](https://qiita.com/azujuuuuuun/items/b93f33e6135228bcdec5 )
