@@ -80,3 +80,11 @@ wikiの指摘
 * コメントをレビュアが確認してOKの場合はResolve押される。
 * 全部のコメントが解決したらクローズされる。  
 * [Resolve conversation?](https://qiita.com/azujuuuuuun/items/b93f33e6135228bcdec5 )
+
+### 2019/12/05(関連Issue#1)  
+* 中田さんと自分でマスタフォームの考え方のずれがある。  
+* [https://news.mynavi.jp/article/fmxphp-4/](https://news.mynavi.jp/article/fmxphp-4/ )←こんな感じが基本。(「結果画面」は不要)  
+* 自分のイメージと[https://news.mynavi.jp/article/fmxphp-4/]で2パターン画面遷移図を作成する。
+* 作成方法はExcelでもペイントでもなんでもいい  
+* 今回のCRUD対象のテーブルは1テーブル。1テーブル少なくとも3画面(一覧画面、登録画面、更新画面、削除機能)  
+* 将来のために、役・点数テーブルのＤＢ設計をやっておくのもあり→今回はやらない。
