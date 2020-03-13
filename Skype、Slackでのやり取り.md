@@ -137,3 +137,19 @@ wikiの指摘
 * なので、どう実装するか？を考えながら作成する必要がある。Javaの基礎とか、サーブレットの知識が必要になります。
 * いろんな書き方があるから、正解はないが、実装者に仕様が伝わればOK。
 * 実装者によって、書き方とかは変わる感じ。今回は、自分で設計して自分で実装すると思うので、最低限の情報があればいい。
+
+### 2020/03/13
+* [https://digitalidentity.co.jp/blog/creative/how-to-jsfiddle.html](https://digitalidentity.co.jp/blog/creative/how-to-jsfiddle.html)
+* JSの勉強に便利。
+* これならどこででも実装できて、保存、共有もできるので活用しよう。
+* HTML＋CSS＋JSをブラウザ上で開発可能。
+* [https://jsfiddle.net/4bx7gd8o/](https://jsfiddle.net/4bx7gd8o/)
+* こんな感じで書ける。
+* [http://www.tohoho-web.com/js/what.htm](http://www.tohoho-web.com/js/what.htm)
+* Web試作の前提に、JavaScriptはES2015以降と記載してるので、古い書き方はやめて新しい文法を使うように心がける。
+* JSの歴史もかなり長いので、ググったら古い書き方で書かれているページが多い。気をつけよう。
+* [https://jsfiddle.net/Lf4j28xp/](https://jsfiddle.net/Lf4j28xp/)
+* JSの入門問題。朝とか昼休みとか手隙の時に。
+* 問題解くときはForkしてから行うこと
+* 解答あり。
+
