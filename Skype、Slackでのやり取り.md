@@ -153,3 +153,6 @@ wikiの指摘
 * 問題解くときはForkしてから行うこと
 * 解答あり。
 
+### 2020/03/16
+* ドラフト版のプルリク↓
+* [WIPの代わりにDraft Pull Requestを利用する (GitHub)](https://qiita.com/tatane616/items/13da1b6797a7b871ad58)
