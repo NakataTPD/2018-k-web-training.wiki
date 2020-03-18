@@ -153,6 +153,7 @@ wikiの指摘
 * 問題解くときはForkしてから行うこと
 * 解答あり。
 * 進捗→[https://jsfiddle.net/o0muk9fg/](https://jsfiddle.net/o0muk9fg/)
+[https://jsfiddle.net/o0muk9fg/1/](https://jsfiddle.net/o0muk9fg/1/)
 
 ### 2020/03/16
 * ドラフト版のプルリク↓
