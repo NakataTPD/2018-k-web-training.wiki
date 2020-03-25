@@ -172,3 +172,14 @@ wikiの指摘
   →詳細は理解していないが、URLとAPIを結びつけるもの？(柏木)  
   →大体そんな感じ。エンドポイント＝URIでOK(中田)  
   →参考URL→[Web API 設計の基本を学ぶ（APIエンドポイント）](https://qiita.com/Amtkxa/items/2c5df130e44e8e8d4a6b) (中田)
+
+### 2020/03/25
+* エンドポイント一覧のレスポンスのstrig、voidはどういう意味か？(柏木)
+  →json→データ（複数あるからJSONにする）  
+   html→html名（htmlと書いてはいるが、実際は遷移先のhtml名をStringで返却する。）（SpringMVCの機能で、Stringが返るとその名前でhtmlを探しに行くようになってる。）  
+   string→データ（単一の値を返すからJSONにする必要がない。）  
+   void→画面から呼び出すだけ。何も画面に返す必要がない場合に使う。例外とかが発生したら例外は拾えるので、正常系においては何も返す必要がない場合にvoidを使う。  
+  →html→@ResponseBody  じゃない  
+   String→@ResponseBody  である  
+  →[https://qiita.com/tag1216/items/3680b92cf96eb5a170f0](https://qiita.com/tag1216/items/3680b92cf96eb5a170f0)
+  →色んなサイトを参考に。(MVCよりBootの方がいいかも)
